@@ -18,7 +18,7 @@
 
 - 👨‍💻 All of my projects are available at **[https://five-turquoise-f3d.notion.site/Hi-I-m-Andrius-fbc0beb825ce83ffb815018e9d9535fc](https://five-turquoise-f3d.notion.site/Hi-I-m-Andrius-fbc0beb825ce83ffb815018e9d9535fc)**
 
-- 📝 I regularly write articles on **[https://www.andriusderevi.com/](https://www.andriusderevi.com/)**
+- 📝 My personal website **[https://www.andriusderevi.com/](https://www.andriusderevi.com/)**
 
 <h3 align="left">Connect with me:</h3>
 
