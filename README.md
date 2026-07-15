@@ -1,24 +1,20 @@
-# Hi 👋, I'm Andrius Dereviancenko
+### Hi, I'm Andrius 👋
 
-### A passionate Ruby developer
+Full-stack Rails developer, ex-touring saxophonist. I spent a decade on stages before Le Wagon, and now I build web apps with the same obsession I used to reserve for horn charts.
 
-- 🔭 I'm currently working on **I'm currently working on apps that give users real agency over their data and how it's presented, from music tools to flexible portfolio sites.**
+**What I'm building:** Rails apps that give people real control over their own data, music discovery tools, flexible portfolio sites, that kind of thing.
 
-- 🌱 I'm currently learning **I'm currently learning design with Figma and going deeper into Ruby on Rails on the backend.**
+**Currently learning:** Figma, and going deeper on Rails backend patterns.
 
-- 👯 I'm looking to collaborate on **I'm looking to collaborate on music-tech projects and web apps for the creative industry.**
+**Down to collaborate on:** music-tech projects, web apps for creative/independent artists.
 
-- 🤝 I'm looking for help with **I'm looking for help with growing as a freelance developer, feedback on my code, my projects, and how I present my work.**
+**Could use help with:** code review, honest feedback on projects, figuring out how to present my work as a freelancer.
 
-- 💬 Ask me about **Ask me about Rails, saxophones, running a DIY concert series, or how Max/MSP and Ruby are weirdly more similar than you'd think.**
+**Ask me about:** Rails, saxophones, running a DIY concert series in Amsterdam, or why Max/MSP patching and Ruby have more in common than you'd expect.
 
-- 📫 How to reach me **a.dereviancenko@gmail.com**
+**Fun fact:** I once translated saxophone pitch into MIDI for a master's thesis. Now I translate user stories into migrations.
 
-- ⚡ Fun fact **I'm a saxophonist who codes**
-
-- 👨‍💻 All of my projects are available at **[https://five-turquoise-f3d.notion.site/Hi-I-m-Andrius-fbc0beb825ce83ffb815018e9d9535fc](https://five-turquoise-f3d.notion.site/Hi-I-m-Andrius-fbc0beb825ce83ffb815018e9d9535fc)**
-
-- 📝 My personal website **[https://www.andriusderevi.com/](https://www.andriusderevi.com/)**
+🔗 [Projects](https://five-turquoise-f3d.notion.site/Hi-I-m-Andrius-fbc0beb825ce83ffb815018e9d9535fc) · [Site](https://www.andriusderevi.com/) · [Email](mailto:a.dereviancenko@gmail.com)
 
 <h3 align="left">Connect with me:</h3>
 
