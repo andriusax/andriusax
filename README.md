@@ -14,7 +14,7 @@ Full-stack Rails developer, ex-touring saxophonist. I spent a decade on stages b
 
 **Fun fact:** I once translated saxophone pitch into MIDI for a master's thesis. Now I translate user stories into migrations.
 
-🔗 [Projects](https://five-turquoise-f3d.notion.site/Hi-I-m-Andrius-fbc0beb825ce83ffb815018e9d9535fc) · [Site](https://www.andriusderevi.com/) · [Email](mailto:a.dereviancenko@gmail.com)
+🔗 [Portfolio](https://andriusderevi.dev/) · [Email](mailto:a.dereviancenko@gmail.com)
 
 <h3 align="left">Connect with me:</h3>
 
